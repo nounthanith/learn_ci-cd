@@ -3,6 +3,8 @@ name: Vue CI/CD
 on:
   push:
     branches: [main]
+  pull_request:
+    branches: [main]
 
 jobs:
   ci-cd:
